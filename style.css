@@ -1,0 +1,43 @@
+body {
+    background-color: aliceblue;
+}
+
+input {
+    box-shadow: 3px 3px#e1e1ff;
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid blue;
+
+}
+
+textarea {
+    border-radius: 5px;
+    border: 2px solid blue;
+}
+
+
+
+
+/* mobile screens */
+@media (max-width: 768px) {
+    input {
+        box-shadow: 3px 3px#e1e1ff;
+        width: 200px;
+        height: 30px;
+        border-radius: 5px;
+        border: 1px solid blue;
+
+    }
+
+    textarea {
+        border-radius: 5px;
+        border: 2px solid blue;
+        width: 200px;
+    }
+}
+
+/*for tablet screens */
+@media (min-width: 769px) and (max-width: 1024px) {}
+
+@media (min-width: 1025px) {}
